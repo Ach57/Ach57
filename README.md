@@ -20,40 +20,50 @@
 
 ## 🧠 About Me
 
-- 🎓 Studying **Data Science**
-- 💡 Passionate about **Machine Learning**, **Artificial Intelligence** and **Software Engineering**
-- 🌱 Always learning and building cool things
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/achraf-c-0bbb19177/)
+- 🎓 Computer Science student at **Concordia University**, Joint Major in **Data Science**
+- 💼 Software Developer at **Saputo**
+- 🤖 Obsessed with **Machine Learning**, **AI** and turning data into something useful
+- 🛠️ I love building full-stack apps, from clean backends to polished UIs
+- 🌍 I speak **English, French, Arabic & German**
+- 🌱 Always learning, always shipping something new
+- 📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/achraf-c-0bbb19177/)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="ml"/>
+  <img src="https://img.shields.io/badge/Data%20Science-8A2BE2?style=for-the-badge&logo=pandas&logoColor=white" alt="ds"/>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2ea44f?style=for-the-badge" alt="open"/>
+</p>
 
 ---
 
 ## 🚀 Languages & Tools
 
-**Languages & Web**
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,cs,js,html,css,bootstrap&theme=dark" alt="languages"/>
-</p>
+**💻 Languages & Web**
 
-**Backend & Databases**
+<img src="https://skillicons.dev/icons?i=py,cpp,java,cs,js,html,css,bootstrap&theme=dark" alt="languages"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="backend"/>
-</p>
+**⚙️ Backend & Databases**
 
-**ML & Data**
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark" alt="backend"/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,pandas,sklearn,opencv&theme=dark" alt="ml"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn"/>
-  <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" width="48" height="48" alt="Hadoop"/>
-</p>
+**🤖 ML & Data**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,pandas,sklearn,opencv&theme=dark" alt="ml"/>
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" height="48" alt="Seaborn"/>
+<img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" width="48" height="48" alt="Hadoop"/>
+
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=Ach57&theme=radical&hide_border=true" alt="streak" width="75%"/>
+  <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ach57&theme=aura_dark" width="100%" alt="profile details"/>
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ach57&theme=aura_dark" width="48%" alt="repos per language"/>
@@ -61,6 +71,8 @@
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ach57&theme=aura_dark" width="48%" alt="stats"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ach57&theme=aura_dark&utcOffset=-5" width="48%" alt="productive time"/>
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ach57&theme=react-dark&hide_border=true&area=true" alt="activity graph" width="100%"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer" width="100%" alt="footer"/>
