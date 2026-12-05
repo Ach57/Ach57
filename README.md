@@ -70,9 +70,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ach57&theme=aura_dark" width="48%" alt="most commit language"/>
   <br/><br/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ach57&theme=aura_dark" width="48%" alt="stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ach57&theme=aura_dark&utcOffset=-5" width="48%" alt="productive time"/>
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ach57&theme=react-dark&hide_border=true&area=true" alt="activity graph" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ach57&theme=aura_dark&utcOffset=-5" width="48%" alt="productive time"/>  
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=100&section=footer" width="100%" alt="footer"/>
